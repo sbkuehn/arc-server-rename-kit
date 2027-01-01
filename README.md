@@ -119,7 +119,7 @@ Microsoft documents the underlying behavior in its Arc-enabled servers articles 
 
 ## Author
 
-Shannon Eldridge-Kuehn, Principal Solutions Architect. Blog: [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com). GitHub: [@sbkuehn](https://github.com/sbkuehn).
+Shannon Eldridge-Kuehn, Principal Architect, Cloud & AI @ Myriad360. Blog: [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com). GitHub: [@sbkuehn](https://github.com/sbkuehn).
 
 ## License
 
